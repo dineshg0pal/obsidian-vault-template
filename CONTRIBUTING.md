@@ -25,6 +25,7 @@ Direct pushes to `main` branch are prohibited.
   - `ci:` CI configuration files and scripts.
   - `perf:` Performance optimizations.
   - `test:` Adding or upgrading tests.
+  - 'revert:' Revert previous commits.
 
 **Format:**
 ```
@@ -34,6 +35,15 @@ Direct pushes to `main` branch are prohibited.
 
 [optional footer(s)]
 ```
+### Breaking Changes
+
+To indicate a breaking change, add `!` after the type/scope.
+
+Example:
+feat!: change API behavior
+
+This signals that the change is not backward compatible.
+
 
 3. **Pull Requests:** All changes must be reviewed and merged via PR.
 
